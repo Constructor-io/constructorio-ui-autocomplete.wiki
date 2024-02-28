@@ -1,9 +1,9 @@
-> ⏸️ V2 is still in the works. This library is currently still in v1.
+> ⏸️ V2 is still in the works. This library is currently in v1.
 
 # Migration Guide - V1 to V2
-As we continue to develop and improve our Open Source Autocomplete UI Library, there will be instances where we will modify or deprecate existing interfaces/functionality for newer, more intuitive ones. Changes that break existing functionality will only be rolled out in **Major** releases. Changes made within the current version will be made backwards compatible
+As we continue to develop and improve our Open Source Autocomplete UI Library, there will be instances where we will modify or deprecate existing interfaces/functionality for newer, more intuitive ones. Changes that break existing functionality will only be rolled out in **Major** releases. Changes made within the current version will be made backwards compatible.
 
-This guide will serve to document and flag future, potentially breaking changes, and assist you as we migrate from v1 to v2.
+This guide will serve to document and flag future, potentially breaking, changes and assist you as we migrate from v1 to v2.
 
 ## Deprecation List
 Items that are to be deprecated are marked within the source code with the tag `@deprecated`.
@@ -17,7 +17,7 @@ useCioAutocomplete's `getItemProps` and `SectionItem` will no longer return the 
 
 Instead,
 - They will be nested under a parent element with one of the following classnames: `.cio-section-products`, `.cio-section-search-suggestions`, `.cio-section-custom`.
-- They will continue to return the classname `cio-item`.
+- They will continue to return the classname `.cio-item`.
 
 
 
